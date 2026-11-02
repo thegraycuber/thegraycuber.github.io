@@ -1,2 +1,4 @@
 
 switch the settings so that random is the first thing you see
+
+rework coloring

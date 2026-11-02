@@ -181,8 +181,20 @@ var palettes = {
 	spooky:{
 		code: "#FFCA99-#13001D-#FC843F-#9531E3-#D53434"
 	},
+	bluebird:{
+		code: "#E5EDFF-#1D3B72-#1AA7FF-#C67DE8-#CF8363"
+	},
 
 }
+		
+/*
+// design more low-key light themes
+#18A50F-#AFE0F0-#355BD3-#D6A307-#E2446E // toy
+#970A80-#FAE7FF-#E24BC4-#10BCB0-#1090D1 // monocob
+#F5E9FF-#2F0655-#8867FE-#4CD6AD-#F569F7 // mystical
+#405312-#BED57C-#629306-#B6941B-#8F501B // shrek
+#C4C8D4-#4B4D5D-#969DB6-#F5F8FF-#1B1B1D // gray
+*/
 
 
 
@@ -195,6 +207,12 @@ function onlyStroke(inputColor, inputWeight){
 function onlyFill(inputColor){
 	noStroke();
 	fill(inputColor);
+}
+
+function fillStroke(inputFill,inputStroke,inputWeight){
+	fill(inputFill);
+	stroke(inputStroke);
+	strokeWeight(inputWeight);
 }
 
 function copyColor(colorToCopy){
@@ -256,7 +274,3 @@ function HSVtoRGB(hue,sat,val){
 		round((rawRGB[2]+adjust)*255)
 	];
 }
-		
-/*
-#18A50F-#AFE0F0-#355BD3-#D6A307-#E2446E // toy
-*/
