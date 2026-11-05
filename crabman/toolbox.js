@@ -587,6 +587,14 @@ function arrayToVector(arrayInput) {
 	return createVector(...arrayInput);
 }
 
+function min2D(vectorA,vectorB){
+	return createVector(min(vectorA.x,vectorB.x),min(vectorA.y,vectorB.y));
+}
+
+function max2D(vectorA,vectorB){
+	return createVector(max(vectorA.x,vectorB.x),max(vectorA.y,vectorB.y));
+}
+
 var isHex = false;
 class Grid {
 	constructor(xMin, yMin, xMax, yMax, sizer, adjust = false, labelColor = 'mono', gridColor = 'backlight', visible = true) {
