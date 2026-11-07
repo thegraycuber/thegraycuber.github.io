@@ -595,6 +595,10 @@ function max2D(vectorA,vectorB){
 	return createVector(max(vectorA.x,vectorB.x),max(vectorA.y,vectorB.y));
 }
 
+function abs2D(vectorA){
+	return createVector(abs(vectorA.x),abs(vectorA.y));
+}
+
 var isHex = false;
 class Grid {
 	constructor(xMin, yMin, xMax, yMax, sizer, adjust = false, labelColor = 'mono', gridColor = 'backlight', visible = true) {

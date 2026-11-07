@@ -20,7 +20,6 @@ function draw(){
 
 	clear();
 
-	iconChecks();
 	if (hideCanvas){
 		return;
 	}

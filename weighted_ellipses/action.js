@@ -147,9 +147,6 @@ function mouseWheel(event){
 //##################################
 
 
-function iconChecks(){
-}
-
 function customToggleHolder(holderType, holderToggle){
 	if (holderType == 'menu'){
 		setOriginAndGrid();
