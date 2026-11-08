@@ -309,6 +309,10 @@ function mouseOverMenu(){
 	return portrait ? focusPoint().y > menuLimit : focusPoint().x < menuLimit;
 }
 
+function controlIsDown(){
+	return keyIsDown(17) || keyIsDown(91);
+}
+
 /*####################################
 
               Misc
@@ -420,7 +424,28 @@ function copyThing(thingToCopy,thingType = null){
 	return thingToCopy;
 }	
 
+function lerpArray(a,b,l){
+	if (Array.isArray(a)){
+		if (!Array.isArray(b)){
+			return [...a];
+		}
 
+		let outArray = [];
+		for (let i = 0; i < max(a.length,b.length); i++){
+			if (i >= a.length){
+				outArray.push(b[i]);
+			} else if (i >= b.length){
+				outArray.push(a[i]);
+			} else {
+				outArray.push(lerpArray(a[i],b[i],l));
+			}
+		}
+		return outArray;
+
+	} else {
+		return lerp(a,b,l);
+	}
+}
 
 function textLimited(textValue, x, y, s, maxSize) {
 
