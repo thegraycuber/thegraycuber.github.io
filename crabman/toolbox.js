@@ -398,6 +398,10 @@ function superscriptInt(superVal, isExponent = true) {
 	return superString;
 }
 
+function setProperty(objectToSet, keyToSet, valueToSet){
+	Object.defineProperty(objectToSet,keyToSet,{value:valueToSet,enumerable:true,configurable:true});
+}
+
 function copyObject(objectToCopy){
 	return JSON.parse(JSON.stringify(objectToCopy));
 }

@@ -38,7 +38,7 @@ function processMod(){
 			let repVal = getRepresentative([round((re-im)/2),im]);
 			let rep = hexStr(repVal); 
 			if (typeof equivalenceClasses[rep] == 'undefined'){
-				Object.defineProperty(equivalenceClasses,rep,{value:{rep:repVal,orbit:-1,hexes:[]},enumerable:true});
+				setProperty(equivalenceClasses,rep,{rep:repVal,orbit:-1,hexes:[]});
 			}
 			equivalenceClasses[rep].hexes.push([re*0.5,im*0.866]);
 		}

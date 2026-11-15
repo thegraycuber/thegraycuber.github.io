@@ -80,9 +80,9 @@ function setup() {
 	for (let crow = 0; crow < crowList.length; crow++){
 		ringList.push('c² = c '+ (sign(crowList[crow]) == 1? '+ ': '- ') + str(abs(crowList[crow])));
 	}
-	Object.defineProperty(controllers,'arrow-ring',{value: new Controller('arrow-ring',ringList,1,'mono')});
-	Object.defineProperty(controllers,'arrow-modulus',{value: new Controller('arrow-modulus',[''],0,'mono')});
-	Object.defineProperty(controllers,'arrow-orbits',{value: new Controller('arrow-orbits',[''],0,'mono')});
+	setProperty(controllers,'arrow-ring',new Controller('arrow-ring',ringList,1,'mono'));
+	setProperty(controllers,'arrow-modulus',new Controller('arrow-modulus',[''],0,'mono'));
+	setProperty(controllers,'arrow-orbits',new Controller('arrow-orbits',[''],0,'mono'));
 
 	while (primes.length < 100){
 		addPrime();
