@@ -339,6 +339,10 @@ icon-menu{
 }
 
 
+.hover-alert, .hover-vivid, .hover-mono, .hover-front, .hover-back, .hover-half{
+	cursor: pointer;
+}
+
 
 .hover-alert:hover {
 	color: var(--color-alert) !important;

@@ -21,9 +21,7 @@ svg {
   	transition: transform .1s;
 }
 
-
 svg:hover {
-  transform: scale(1.06);
 	cursor: pointer;
 }
 

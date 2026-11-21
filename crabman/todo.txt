@@ -1,9 +1,16 @@
 
-custom highlight color
+rename arrow to triangle, and make actual arrow
+standardize icon svg sizing to all be near 100
+minimize global stuff
+rename Controller
+matrix mult throws error instead of console log
+
+consolidate repeated css into core
+
 improve the readme
 remove iframes?
-rename Controller
+
+custom highlight color
 favorites backwards
-consolidate repeated css into core
 css file with variable aspect ratio for common controls?
 make lastFrame part of toolbox, morningRoutine

@@ -13,6 +13,12 @@ function hideElement(hiddenId) {
 	document.getElementById(hiddenId).style.display = 'none';
 }
 
+function toggleById(elementId,toggleList){
+	let el = document.getElementById(elementId);
+	for (let t of toggleList) el.classList.toggle(t);
+}
+
+
 var popupList = [];
 var popdownList = [];
 function hidePopups() {
@@ -149,7 +155,7 @@ function pasteEnter() {
 
 }
 
-function dummy() {}
+function dummy() {};
 
 var controllers = {};
 class Controller {
@@ -406,7 +412,7 @@ function copyObject(objectToCopy){
 	return JSON.parse(JSON.stringify(objectToCopy));
 }
 
-function copyThing(thingToCopy,thingType = null){
+function copyThing(thingToCopy,thingType){
 
 	if (thingType == 'vector'){
 		return thingToCopy.copy();
