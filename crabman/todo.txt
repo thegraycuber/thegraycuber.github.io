@@ -1,4 +1,6 @@
 
+make color palettes look better. don't lerp between accents
+
 rename arrow to triangle, and make actual arrow
 standardize icon svg sizing to all be near 100
 minimize global stuff

@@ -138,10 +138,10 @@ var palettes = {
 		alert: '#e5686e'
 	},
 	forest:{
-		front: '#d6ddcb',
+		front: '#cdddcbff',
 		back: '#063a2a',
 		mono: '#3fbd75',
-		vivid: '#d8b801',
+		vivid: '#ffdc13ff',
 		alert: '#ee8060'
 	},
 	dark:{
@@ -184,12 +184,13 @@ var palettes = {
 	bluebird:{
 		code: "#E5EDFF-#1D3B72-#1AA7FF-#C67DE8-#CF8363"
 	},
+	toybox:{
+		code: "#481FBC-#95EBFF-#085AFF-#0AAB00-#DA3776"
+	},
 
 }
 		
 /*
-// design more low-key light themes
-#18A50F-#AFE0F0-#355BD3-#D6A307-#E2446E // toy
 #970A80-#FAE7FF-#E24BC4-#10BCB0-#1090D1 // monocob
 #F5E9FF-#2F0655-#8867FE-#4CD6AD-#F569F7 // mystical
 #405312-#BED57C-#629306-#B6941B-#8F501B // shrek
