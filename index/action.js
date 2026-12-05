@@ -155,6 +155,8 @@ function randomPalette(){
 
 
 var videoLinks = [
+	'https://youtu.be/r65iY-sijOQ', // lightswitch math
+	'https://youtu.be/RIBsgSi2380', // saying numbers accurately
 	'https://youtu.be/32SyhSNtGew', // hiking in imaginary numbers
 	'https://youtu.be/S9-S7knul30', // negative ellipses
 	'https://youtu.be/VKeg2NtzJAo', // ellipses with 3 foci
