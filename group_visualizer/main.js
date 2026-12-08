@@ -123,8 +123,8 @@ function preload() {
 	boldFont = loadFont('/media/AshkinsonBold_prod.ttf');
 	regularFont = loadFont('/media/AshkinsonRegular_000.ttf');
 	
-	genData = loadTable('group_generators_015.csv', 'csv', 'header');
-	elData = loadTable('group_labels_015.csv', 'csv', 'header');
+	genData = loadTable('group_generators.csv', 'csv', 'header');
+	elData = loadTable('group_labels.csv', 'csv', 'header');
 }
 
 
