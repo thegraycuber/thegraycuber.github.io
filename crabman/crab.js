@@ -57,8 +57,8 @@ function setup(){
 	// console.log(colorToHex(lerpColor(palette.mono,palette.front,a)));
 	// }
 
-	// console.log(colorToHex(palette.backlight));
-	// console.log(colorToHex(palette.backdark));
+	console.log('half',colorToHex(palette.half));
+	console.log('backlight',colorToHex(palette.backlight));
+	console.log('backdark',colorToHex(palette.backdark));
 	// console.log(colorToHex(palette.gray));
-	// console.log(colorToHex(palette.half));
 }

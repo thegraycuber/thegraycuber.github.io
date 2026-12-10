@@ -339,7 +339,7 @@ icon-menu{
 }
 
 
-.hover-alert, .hover-vivid, .hover-mono, .hover-front, .hover-back, .hover-half{
+.hover-alert, .hover-vivid, .hover-mono, .hover-front, .hover-back, .hover-backlight, .hover-backdark, .hover-half{
 	cursor: pointer;
 }
 
@@ -368,6 +368,16 @@ icon-menu{
 	color: var(--color-back) !important;
 	fill: var(--color-back) !important;
 	stroke: var(--color-back) !important;
+}
+.hover-backlight:hover {
+	color: var(--color-backlight) !important;
+	fill: var(--color-backlight) !important;
+	stroke: var(--color-backlight) !important;
+}
+.hover-backdark:hover {
+	color: var(--color-backdark) !important;
+	fill: var(--color-backdark) !important;
+	stroke: var(--color-backdark) !important;
 }
 .hover-half:hover {
 	color: var(--color-half) !important;
