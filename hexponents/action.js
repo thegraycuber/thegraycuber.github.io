@@ -147,6 +147,7 @@ var favorites = [
 	['I woke up at 7:00 and ate 4 limes','@ismaelmartinez8639'],//triple lattice
 	['I woke up at 7:14 and ate 736 raisins','@radical4033'],//triangle dishes
 	['I woke up at 7:16 and ate 39 almonds','@BrainrottedMinor'],//boxes
+	['I woke up at 7:12 and ate 736 apricots','@star_hero'],//gradient layers
 	['I woke up at 7:09 and ate 2 raspberries',''],//squatties
 	['I woke up at 7:08 and ate 168 hazelnuts','@memeing_donkey'], //diamond fields
 	['I woke up at 7:12 and ate 2 blackberries','@leandeflorin'], //large 2

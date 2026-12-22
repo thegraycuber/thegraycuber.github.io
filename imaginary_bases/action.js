@@ -185,7 +185,7 @@ function mouseWheel(event){
 
 function showEditIcon(){
 	document.getElementById('view-icon').style.display = 'none';
-	document.getElementById('edit-icon').style.display = 'flex';
+	document.getElementById('edit-icon').style.display = 'flexbase 3+2ω with digits 0, 1, 1+ω, ω, -1, -1-ω, and -ω';
 }
 
 function showViewIcon(){
@@ -626,6 +626,7 @@ var favorites = [
 ['base 2+2i with digits 0, i, 1, -1, -i, 6, 1-i, and -1-i color by 1st','@1ne00dred2wenty4our'],
 ['base 9+8ω with digits 0, 2, -2, 2ω, 3+3ω, -2ω, -2-2ω, 3ω, -1+2ω, -2+2ω, 1+4ω, 2+2ω, 2+4ω, 2+3ω, 4+3ω, 3+ω, 3, 4+2ω, 3-ω, 2-2ω, 1-2ω, -3ω, -1-4ω, -3-3ω, -2-3ω, -2-4ω, -4-3ω, -3-ω, -4-2ω, -3, -3+ω, -1-5ω, 5+4ω, and -4+ω color by 2nd','@agravitraxpro5933'],
 ['base -2-2i with digits 0, 1+i, -i, -1, 1, 2+i, and -1+i color by 3rd','@Not14Redmi-t5o'],
+['base 3-3ω with digits 0, -1-4ω, 4+3ω, 3-ω, 3+4ω, -3+ω, -4-ω, -1+3ω, 1+4ω, 1-3ω, -4-3ω, -3-4ω, 4+ω, -2-2ω, 2ω, -2, 2+2ω, -2ω, 2, 3-2ω, -5-3ω, 2+5ω, -3+2ω, 5+3ω, and -2-5ω color by 3rd','@night_rain.k'],
 ['base -1+ω with digits 0, 1, and 1+ω',''],
 // ['base 10 with digits 0, -109, 22, 13, 4, 5, 86, -3013, 88, -1','@StephenjamesRidge'],
 ['base 7 with digits 0, 2+ω, 1+ω, 1+2ω, -1-ω, 1, -1, ω, -1+ω, -ω, -1-2ω, 1-ω, -2-ω, 3, 4+2ω, 3+3ω, 3ω, -3, -3-3ω, -3ω, -2+2ω, 2+4ω, -2-4ω, 2-2ω, -4-2ω, 1-2ω, -2+ω, -3-ω, 3+2ω, 1+3ω, -2-3ω, -2, 3+ω, and 2-ω','@NaTra2019'],
@@ -637,6 +638,7 @@ var favorites = [
 ['base -3+ω with digits 0, 1, 1+ω, ω, -1, 1-ω, -1-2ω, -ω, 1+2ω, 2+ω, -2-ω, -1-ω, and -1+ω color by 2nd',''],
 ['base -1+ω with digits 0, 1, and 2 color by 2nd','@Franek-n1i'],
 ['base -2 with digits 0, 1, ω, and -1-ω','@Amipotsophspond'],
+['base 3+ω with digits 0, -ω, 1, -1-ω, ω, 1+3ω, and 1+ω color by 5th','@nathangamble125'],
 ['base 1+2ω with digits 0, 1, and 3+5ω','@kinoseidon'],
 ['base -6-ω with digits 0, 2+4ω, 4ω, 4+2ω, -4-4ω, -3, 3, -3-3ω, 3ω, 2, -1-ω, -ω, 1+ω, -1, 4, -2ω, -2, 2-2ω, -3ω, -4, 2+2ω, -2-2ω, 1, ω, -2+2ω, 3+3ω, -2-4ω, 2ω, 4+4ω, -4ω, and -4-2ω',''],
 ['base 4 with digits 0, 4+3ω, 1-ω, 1, -3+ω, 1+2ω, -2-ω, -1-ω, -2+ω, ω, 3+2ω, -1-4ω, -1-3ω, 2+2ω, -2, and -2ω','@TheAgamemnon911'],
@@ -646,6 +648,7 @@ var favorites = [
 ['base 3 with digits 0, 1, 1+i, -1, -i, i, 1-i, -1-i, and -1+i color by 3rd','@theoverlordofforksofficial'],
 ['base 3i with digits 0, 1, i, -1, -i, 2+2i, -2-2i, 2-2i, and -2+2i color by 3rd',''],
 ['base 2 with digits 0, 1, and 1+ω color by 1st','@RodrigoParaNiños'],
+['base 4+i with digits 0, 4-2i, 5+2i, 6, 1+i, 5-i, 5+i, 2+2i, 2-2i, 1-2i, 3+3i, 3-3i, 4+2i, 1+2i, 5-2i, and 1-i color by 1st','@jayschannel-b4m'],
 ['base 1+6ω with digits 0, 1, ω, -1-ω, -1+ω, -1-2ω, 2+ω, -1-3ω, 3+2ω, -2+ω, 3+3ω, -3, -3ω, -3-ω, 1-2ω, and 2+3ω color by 1st','@supu8599'],
 ['base -2-2ω with digits 0, 1+ω, -ω, and -1 color by 2nd','@kshamasharma4725'],
 ['base 3 with digits 0, 2, 2+ω, 1-ω, -ω, and 1+ω','@StephenjamesRidge'],
@@ -653,9 +656,11 @@ var favorites = [
 ['base 5 with digits 0, 1, 1+ω, -1, -ω, ω, -1-2ω, 2+2ω, 2+ω, -1-ω, -2, -1+ω, 2ω, 2, -2ω, 1-ω, -2-ω, -2-2ω, -2-3ω, -2-4ω, and -1-3ω color by 2nd','@noesenard6649'],
 ['base -6-ω with digits 0, 2+3ω, -4-4ω, 4+3ω, 4ω, -1+ω, 1-ω, -2-ω, 1+2ω, -4-ω, -3-ω, 1+4ω, 3+2ω, -2+ω, 4, -1+3ω, 4+ω, 3-ω, -1-2ω, -4, -3-4ω, 3+4ω, 1-2ω, -1-3ω, -3+ω, 2+ω, -1-4ω, 1-3ω, 4+4ω, -4ω, and -4-3ω','a family of squirrels'],
 ['base 2+i with digits 0, 1, 2, -1, and 2+2i color by 2nd','@JHF563'],
+['base 5 with digits 0, 1, 1+i, -1, -i, i, 1-i, -1-i, and -1+i color by 3rd','@AusBloxOfficial'],
 ['base -2+3ω with digits 0, -ω, -1-ω, ω, -3-ω, 2+2ω, -1+2ω, -2ω, 1, 1-2ω, 3+ω, -2-3ω, -2, -3-3ω, 2+3ω, 3ω, 1+ω, -1, and 3 color by 2nd',''],
 ['base 4 with digits 0, 2+2ω, ω, 1+ω, 3+ω, 1, -1-ω, -ω, 1-ω, -2ω, -1, -2-ω, 2, 1+2ω, -2+ω, and -1-2ω','@Slaydrik'],
 ['base -1+2i with digits 0, 1, i, -1, and -i',''],
+['base 3+2ω with digits 0, 1, 1+ω, ω, -1, -1-ω, and -ω','@magmagmag12345'],
 ['base 2+2ω with digits 0, -ω, 1, and -3ω','@a71_special'],
 ['base 2 with digits 0, 1, 3+ω, and 2+3ω color by 5th','@not_threadbox'],
 ['base -2+3ω with digits 0, 1, ω, -5-3ω, 2+5ω, -1-ω, 3-2ω, 4+3ω, 3+ω, 2ω, -2-3ω, 3+2ω, -1+2ω, 2, -2+ω, -1-3ω, -2-2ω, -1-4ω, and -3+ω color by 2nd',''],
