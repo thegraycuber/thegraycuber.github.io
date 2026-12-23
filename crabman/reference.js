@@ -11,5 +11,9 @@ const upperString = caseString.toUpperCase();
 const lowerString = caseString.toLowerCase();
 
 
+const stringExample = 'abc123';
+const charCodeExample = stringExample.charCodeAt(2);
+
+
 let points = [{x:0,y:4},{x:3,y:1},{x:5,y:2}];
 points.sort((a, b) => a.y - b.y);
